@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environment
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Generated models
+models/
+*.joblib
+*.pkl
+
+# Generated outputs
+scorer_results/
+reports/figures/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+.venv/
+
+__pycache__/
+
+.ipynb_checkpoints/
+
+*.pyc
+
+*.pyo
+
+*.pyd
+
+*.log
+
+.DS_Store
+
+Thumbs.db
